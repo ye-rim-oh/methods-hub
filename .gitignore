@@ -1,0 +1,10 @@
+.codex_tmp/
+*.tmp
+*.temp
+*.bak
+__pycache__/
+*.py[cod]
+notes/
+scripts/
+data/*
+!data/readings.json
